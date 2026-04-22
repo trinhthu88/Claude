@@ -1,0 +1,10 @@
+{
+  "name": "vn-coaching",
+  "description": "Corporate coaching, training design, and L&D proposal writing for the Vietnamese market. Includes 4 skills: coaching program design, RFP proposal writing, flagship day facilitation, and Vietnamese market localization.",
+  "version": "1.0.0",
+  "author": {
+    "name": "D&P"
+  },
+  "homepage": "",
+  "keywords": ["coaching", "vietnam", "training", "L&D", "proposal", "RFP", "SHIFT", "Techcombank", "Seabank"]
+}
